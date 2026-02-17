@@ -1,0 +1,133 @@
+
+Alright. I’m giving you something practical, portfolio-worthy, and slightly challenging.
+
+---
+
+# 🔥 Project: Trade Journal Dashboard (Array of Objects Heavy)
+
+Since you trade, let’s make it relevant.
+
+You’ll create a **Trade Journal App** where each trade is an object inside an array.
+
+---
+
+## 🧠 Step 1: Your Data Structure
+
+Start with something like this:
+
+```js
+const trades = [
+  {
+    pair: "EURJPY",
+    direction: "Buy",
+    risk: 1,
+    result: 2.5,
+    session: "London"
+  },
+  {
+    pair: "GBPUSD",
+    direction: "Sell",
+    risk: 1,
+    result: -1,
+    session: "New York"
+  }
+];
+```
+
+Each trade = one object.
+
+---
+
+## 🎯 Your Tasks (Core Requirements)
+
+### 1️⃣ Display all trades on the page
+
+Use:
+
+* `forEach()` or `map()`
+* DOM manipulation
+
+Each trade should show:
+
+* Pair
+* Direction
+* Result
+
+---
+
+### 2️⃣ Add a new trade
+
+Create a form that:
+
+* Takes user input
+* Pushes a new object into the array
+* Re-renders the list
+
+This teaches:
+
+* Object creation
+* Array push
+* State updating
+
+---
+
+### 3️⃣ Show statistics (this is where it gets juicy)
+
+Calculate using the array:
+
+* Total trades
+* Win rate %
+* Total R gained/lost
+* Best pair
+* Worst session
+
+Use:
+
+* `filter()`
+* `reduce()`
+* `map()`
+
+Example:
+
+```js
+const wins = trades.filter(trade => trade.result > 0);
+```
+
+---
+
+### 4️⃣ Add Filters (Advanced Mode)
+
+Buttons like:
+
+* Show only wins
+* Show only losses
+* Filter by session
+
+This forces you to manipulate arrays properly.
+
+---
+
+### 5️⃣ Delete a Trade (Optional Boss Level)
+
+Remove trade by index using:
+
+```js
+splice()
+```
+
+---
+
+# 🧩 Why This Is Perfect For You
+
+You’ll practice:
+
+* Arrays of objects
+* DOM updates
+* Array methods (map, filter, reduce)
+* Event listeners
+* State management logic
+
+And it connects to trading — so it won’t feel random.
+
+---
+

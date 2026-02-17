@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trade Journal Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+
+    <header>
+      <h1>Trade Journal Dashboard</h1>
+    </header>
+
+    <!-- Stats Section -->
+    <section class="stats">
+      <div class="stat-card">
+        <h3>Total Trades</h3>
+        <p id="totalTrades">0</p>
+      </div>
+
+      <div class="stat-card">
+        <h3>Win Rate</h3>
+        <p id="winRate">0%</p>
+      </div>
+
+      <div class="stat-card">
+        <h3>Total R</h3>
+        <p id="totalR">0</p>
+      </div>
+    </section>
+
+    <!-- Add Trade Form -->
+    <section class="form-section">
+      <h2>Add Trade</h2>
+      <form id="tradeForm">
+        <input type="text" id="pair" placeholder="Pair (e.g. EURUSD)" required />
+
+        <select id="direction">
+          <option value="Buy">Buy</option>
+          <option value="Sell">Sell</option>
+        </select>
+
+        <input type="number" id="risk" placeholder="Risk %" required />
+        <input type="number" id="result" placeholder="Result (R)" required />
+
+        <select id="session">
+          <option value="London">London</option>
+          <option value="New York">New York</option>
+          <option value="Asia">Asia</option>
+        </select>
+
+        <button type="submit" id="addBtn">Add Trade</button>
+      </form>
+    </section>
+
+    <!-- Filter Buttons -->
+    <section class="filters">
+      <button id="showAll">All</button>
+      <button id="showWins">Wins</button>
+      <button id="showLosses">Losses</button>
+    </section>
+
+    <!-- Trades List -->
+    <section class="trade-list">
+      <h2>All Trades</h2>
+      <div id="tradesContainer">
+        <!-- JS will inject trade cards here -->
+      </div>
+    </section>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
